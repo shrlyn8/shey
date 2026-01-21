@@ -1,0 +1,81 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+/* Main Grid Layout */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: #0d1658;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #0d1658;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar ul {
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 8px 0;
+}
+
+/* Gallery (spans multiple columns) */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    background-color: #0d1658;
+    padding: 20px;
+}
+
+/* Gallery Cards */
+.card {
+    height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #e0e0e0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Images inside cards */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Optional hover effect */
+.card:hover {
+    transform: scale(1.03);
+    transition: transform 0.3s ease;
+}
+
+/* Footer */
+.footer {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: #0d1658;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
